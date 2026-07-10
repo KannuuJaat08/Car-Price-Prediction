@@ -45,5 +45,4 @@ streamlit run app.py
 ---
 
 ## ❤️ Made By
-
-Navya
+Kanishk
