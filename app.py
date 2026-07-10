@@ -190,8 +190,7 @@ if st.button("Predict Price"):
         """,
         unsafe_allow_html=True
     )
-#     st.markdown("---")
-# st.write("Made with ❤️ by Navya")
+
 
 # import streamlit as st
 # import pickle
